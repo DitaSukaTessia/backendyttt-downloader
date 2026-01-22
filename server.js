@@ -103,7 +103,7 @@ app.get("/api/download", (req, res) => {
   ytdlp.stderr.on("data", (err) => console.error(err.toString()));
 });
 
-const PORT = 3000;
+const PORT = process.env.PORT || 3000;
 app.listen(PORT, () => {
   console.log("AV_scrap secured backend running on http://localhost:" + PORT);
 });
